@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/whereitfalls-brand.png" width="190" alt="WhereItFalls"></p>
+
 # WhereItFalls
 
 Which airports and communities lie beneath a possible satellite reentry path? WhereItFalls overlays orbital forecasts with population and airport data to highlight areas worth monitoring. The map shows an uncertainty corridor, not a predicted impact point.
