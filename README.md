@@ -1,23 +1,14 @@
 # WhereItFalls
 
-**Space debris reentry ground-risk alerting for civil defense, aviation, and the public.**
+Which airports and communities lie beneath a possible satellite reentry path? WhereItFalls overlays orbital forecasts with population and airport data to highlight areas worth monitoring. The map shows an uncertainty corridor, not a predicted impact point.
 
-Consumes orbital reentry predictions (defunct satellites, rocket bodies, trackable debris), propagates ground-track uncertainty corridors, intersects them with airports, regions, and population density, and emits risk heatmaps and webhook alerts.
+[Run locally](#run-locally) · [Architecture](docs/ARCHITECTURE.md) · [Data sources](docs/DATA_SOURCES.md) · [API](docs/API.md)
 
-> They avoid collisions up there. **WhereItFalls warns who is underneath.**
+![Globe view of the reentry dashboard](docs/assets/shots/dashboard-globe.png)
 
-Built for **FIAP Global Solution — "Space Connect"** (space economy).
+Built for FIAP Global Solution, Space Connect. This is a [team project](https://github.com/badmuriss/whereitfalls). For a first look, run the demo with cached fixtures before connecting Space-Track.
 
----
-
-## Problem summary
-
-- 1 to 2 Starlink satellites reenter **every day** (projected ~5/day); a trackable object reenters roughly every 2.5 days.
-- Recent real debris landings include a Falcon 9 stage in Poland (2025), a rocket ring in Kenya, and a Long March 5B core over Indonesia/Malaysia (2022).
-- Byers et al. (*Nature Scientific Reports*) estimate a **~10% chance** of human casualty from rocket debris over the next decade and ~26%/year chance of debris crossing busy airspace.
-- FAA, UNOOSA, and IAA advocate accessible regional reentry warnings; today data stays locked inside specialist catalogs.
-
-Sources and background research live in [`docs/RESEARCH.md`](docs/RESEARCH.md).
+[Research and background](docs/RESEARCH.md)
 
 ## Solution pipeline
 
